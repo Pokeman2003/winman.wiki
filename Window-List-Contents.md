@@ -1,10 +1,12 @@
-This page covers every variable found in the window list and element lists.
+This page covers every variable found in the two major list setups, window list and element lists.
 
 # General
 ## Slot 0
 Color schema
 ## Slot 7
 Element list
+## Slot 8
+Integer. Window style.
 # Position and Width
 ## Slot 1
 Integer. Position X.
