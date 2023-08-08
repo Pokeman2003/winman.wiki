@@ -7,16 +7,18 @@ Color schema
 Element list
 ### Slot 2
 Integer. Window style.
-## Position and Width
 ### Slot 3
-Integer. Position X.
+Surface. The window's surface.
+## Position and Width
 ### Slot 4
-Integer. Position Y.
+Integer. Position X.
 ### Slot 5
-Integer. Interactable width.
+Integer. Position Y.
 ### Slot 6
-Integer. Interactable height.
+Integer. Interactable width.
 ### Slot 7
-Integer. Calculated window width.
+Integer. Interactable height.
 ### Slot 8
+Integer. Calculated window width.
+### Slot 9
 Integer. Calculated window height.
