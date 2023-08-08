@@ -9,16 +9,18 @@ Element list
 Integer. Window style.
 ### Slot 3
 Surface. The window's surface.
-## Position and Width
 ### Slot 4
-Integer. Position X.
+String. Window title.
+## Position and Width
 ### Slot 5
-Integer. Position Y.
+Integer. Position X.
 ### Slot 6
-Integer. Interactable width.
+Integer. Position Y.
 ### Slot 7
-Integer. Interactable height.
+Integer. Interactable width.
 ### Slot 8
-Integer. Calculated window width.
+Integer. Interactable height.
 ### Slot 9
+Integer. Calculated window width.
+### Slot 10
 Integer. Calculated window height.
