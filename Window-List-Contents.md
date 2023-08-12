@@ -4,7 +4,7 @@ This page covers every variable found in the two major list setups, window list 
 ### Slot 0
 Color schema
 ### Slot 1
-Element list
+Script to execute
 ### Slot 2
 Integer. Window style.
 ### Slot 3
